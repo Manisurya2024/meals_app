@@ -1,0 +1,44 @@
+<!-- app/views/meals/index.html.erb -->
+<div class="container mt-4">
+  <h1>Meals search</h1>
+
+  <%= form_with url: meals_path, method: :get, local: true, class: "form-inline my-3" do %>
+    <div class="form-group mr-2">
+      <%= text_field_tag :s, @query, placeholder: "search meals (e.g., chicken)", class: "form-control" %>
+    </div>
+    <%= submit_tag "Search", class: "btn btn-primary" %>
+  <% end %>
+
+  <% if @meals.any? %>
+    <table class="table table-striped table-responsive">
+      <thead>
+        <tr>
+          <th>Image</th>
+          <th>Name</th>
+          <th>Category</th>
+          <th>Area</th>
+          <th>Details</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% @meals.each do |meal| %>
+          <tr>
+            <td>
+              <% if meal['strMealThumb'].present? %>
+                <%= image_tag meal['strMealThumb'], alt: meal['strMeal'], width: 80, height: 80, class: "img-thumbnail" %>
+              <% else %>
+                No image
+              <% end %>
+            </td>
+            <td><%= meal['strMeal'] %></td>
+            <td><%= meal['strCategory'] %></td>
+            <td><%= meal['strArea'] %></td>
+            <td><%= link_to "View", meal_path(meal['idMeal']), class: "btn btn-sm btn-outline-primary" %></td>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+  <% else %>
+    <p>No results. Enter a search parameter (e.g. <code>?s=chicken</code>).</p>
+  <% end %>
+</div>

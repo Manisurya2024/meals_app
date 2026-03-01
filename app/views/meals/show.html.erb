@@ -1,0 +1,30 @@
+<!-- app/views/meals/show.html.erb -->
+<div class="container mt-4">
+  <% if @meal %>
+    <h1><%= @meal['strMeal'] %></h1>
+    <div class="row">
+      <div class="col-md-4">
+        <%= image_tag @meal['strMealThumb'], alt: @meal['strMeal'], class: "img-fluid" if @meal['strMealThumb'].present? %>
+      </div>
+      <div class="col-md-8">
+        <p><strong>Category:</strong> <%= @meal['strCategory'] %></p>
+        <p><strong>Area:</strong> <%= @meal['strArea'] %></p>
+        <p><strong>Instructions:</strong></p>
+        <p><%= simple_format @meal['strInstructions'] %></p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <% (1..20).each do |i| %>
+            <% ingredient = @meal["strIngredient#{i}"] %>
+            <% measure = @meal["strMeasure#{i}"] %>
+            <% if ingredient.present? && ingredient.strip != "" %>
+              <li><%= "#{ingredient} #{measure}".strip %></li>
+            <% end %>
+          <% end %>
+        </ul>
+
+        <%= link_to "Back to search", root_path(s: params[:s]), class: "btn btn-secondary" %>
+      </div>
+    </div>
+  <% end %>
+</div>
