@@ -30,7 +30,7 @@ gem "bootsnap", require: false
 gem "httparty"
 
 # Optional: Bootstrap & Sass integration (if you prefer gem-based bootstrap)
-gem "bootstrap", "~> 4.6"
+gem "bootstrap", "~> 5.3"
 gem "sassc-rails"
 
 # Use sqlite locally (dev + test)
