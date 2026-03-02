@@ -1,0 +1,332 @@
+remote: Updated 125 paths from 6a4f4c2        
+remote: Compressing source files... done.        
+remote: Building source:        
+remote: 
+remote: -----> Building on the Heroku-24 stack        
+remote: -----> Using buildpacks:        
+remote:        1. heroku-community/apt        
+remote:        2. heroku/ruby        
+remote: -----> Apt app detected        
+remote: -----> Detected Aptfile or Stack changes, flushing cache        
+remote: -----> Updating APT package index        
+remote:        Get:1 https://apt.postgresql.org/pub/repos/apt noble-pgdg InRelease [180 kB]        
+remote:        Get:2 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]        
+remote:        Get:3 https://apt.postgresql.org/pub/repos/apt noble-pgdg/main amd64 Packages [637 kB]        
+remote:        Get:4 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]        
+remote:        Get:5 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]        
+remote:        Get:6 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1,258 kB]        
+remote:        Get:7 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]        
+remote:        Get:8 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1,808 kB]        
+remote:        Get:9 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1,883 kB]        
+remote:        Get:10 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]        
+remote:        Get:11 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [2,275 kB]        
+remote:        Get:12 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2,017 kB]        
+remote:        Get:13 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.5 kB]        
+remote:        Get:14 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [34.6 kB]        
+remote:        rm: cannot remove '/var/cache/apt/archives/partial/*.deb': Permission denied        
+remote:        Fetched 30.1 MB in 4s (7,450 kB/s)        
+remote:        Reading package lists...        
+remote: -----> Fetching .debs for imagemagick         
+remote:        Reading package lists...        
+remote:        Building dependency tree...        
+remote:        0 upgraded, 0 newly installed, 1 reinstalled, 0 to remove and 108 not upgraded.        
+remote:        Need to get 14.2 kB of archives.        
+remote:        After this operation, 0 B of additional disk space will be used.        
+remote:        Get:1 http://archive.ubuntu.com/ubuntu noble/universe amd64 imagemagick amd64 8:6.9.12.98+dfsg1-5.2build2 [14.2 kB]        
+remote:        Fetched 14.2 kB in 0s (265 kB/s)        
+remote:        Download complete and in download only mode        
+remote: -----> Installing imagemagick_8%3a6.9.12.98+dfsg1-5.2build2_amd64.deb        
+remote: -----> Writing profile script        
+remote: -----> Exporting environment        
+remote: -----> Rewrite package-config files        
+remote: -----> Ruby app detected        
+remote: -----> Using Ruby version: ruby-3.4.8        
+remote: -----> Installing bundler 4.0.7        
+remote: -----> Installing dependencies using bundler 4.0.7        
+remote:        Running: BUNDLE_WITHOUT='development:test' BUNDLE_PATH=vendor/bundle BUNDLE_BIN=vendor/bundle/bin BUNDLE_DEPLOYMENT=1 bundle install -j4        
+remote:        Fetching gem metadata from https://rubygems.org/.........        
+remote:        Fetching rake 13.3.1        
+remote:        Installing rake 13.3.1        
+remote:        Fetching base64 0.3.0        
+remote:        Fetching bigdecimal 4.0.1        
+remote:        Fetching concurrent-ruby 1.3.6        
+remote:        Fetching connection_pool 3.0.2        
+remote:        Installing base64 0.3.0        
+remote:        Fetching drb 2.2.3        
+remote:        Installing bigdecimal 4.0.1 with native extensions        
+remote:        Installing connection_pool 3.0.2        
+remote:        Installing drb 2.2.3        
+remote:        Fetching json 2.18.1        
+remote:        Fetching logger 1.7.0        
+remote:        Installing logger 1.7.0        
+remote:        Installing concurrent-ruby 1.3.6        
+remote:        Installing json 2.18.1 with native extensions        
+remote:        Fetching prism 1.9.0        
+remote:        Installing prism 1.9.0 with native extensions        
+remote:        Fetching securerandom 0.4.1        
+remote:        Installing securerandom 0.4.1        
+remote:        Fetching uri 1.1.1        
+remote:        Installing uri 1.1.1        
+remote:        Fetching builder 3.3.0        
+remote:        Installing builder 3.3.0        
+remote:        Fetching erubi 1.13.1        
+remote:        Installing erubi 1.13.1        
+remote:        Fetching racc 1.8.1        
+remote:        Installing racc 1.8.1 with native extensions        
+remote:        Fetching crass 1.0.6        
+remote:        Installing crass 1.0.6        
+remote:        Fetching rack 3.2.5        
+remote:        Installing rack 3.2.5        
+remote:        Fetching useragent 0.16.11        
+remote:        Installing useragent 0.16.11        
+remote:        Fetching prettyprint 0.2.0        
+remote:        Installing prettyprint 0.2.0        
+remote:        Fetching erb 6.0.2        
+remote:        Installing erb 6.0.2 with native extensions        
+remote:        Fetching date 3.5.1        
+remote:        Installing date 3.5.1 with native extensions        
+remote:        Fetching stringio 3.2.0        
+remote:        Installing stringio 3.2.0 with native extensions        
+remote:        Fetching tsort 0.2.0        
+remote:        Installing tsort 0.2.0        
+remote:        Fetching io-console 0.8.2        
+remote:        Installing io-console 0.8.2 with native extensions        
+remote:        Fetching thor 1.5.0        
+remote:        Installing thor 1.5.0        
+remote:        Fetching zeitwerk 2.7.5        
+remote:        Installing zeitwerk 2.7.5        
+remote:        Fetching nio4r 2.7.5        
+remote:        Installing nio4r 2.7.5 with native extensions        
+remote:        Fetching websocket-extensions 0.1.5        
+remote:        Installing websocket-extensions 0.1.5        
+remote:        Fetching timeout 0.6.0        
+remote:        Installing timeout 0.6.0        
+remote:        Fetching marcel 1.1.0        
+remote:        Installing marcel 1.1.0        
+remote:        Fetching mini_mime 1.1.5        
+remote:        Installing mini_mime 1.1.5        
+remote:        Fetching execjs 2.10.0        
+remote:        Installing execjs 2.10.0        
+remote:        Fetching msgpack 1.8.0        
+remote:        Installing msgpack 1.8.0 with native extensions        
+remote:        Fetching popper_js 1.16.1        
+remote:        Installing popper_js 1.16.1        
+remote:        Fetching csv 3.3.5        
+remote:        Installing csv 3.3.5        
+remote:        Fetching ffi 1.17.3 (x86_64-linux-gnu)        
+remote:        Installing ffi 1.17.3 (x86_64-linux-gnu)        
+remote:        Fetching pg 1.6.3 (x86_64-linux)        
+remote:        Installing pg 1.6.3 (x86_64-linux)        
+remote:        Fetching tilt 2.7.0        
+remote:        Installing tilt 2.7.0        
+remote:        Fetching mini_magick 5.3.1        
+remote:        Installing mini_magick 5.3.1        
+remote:        Fetching i18n 1.14.8        
+remote:        Installing i18n 1.14.8        
+remote:        Fetching tzinfo 2.0.6        
+remote:        Installing tzinfo 2.0.6        
+remote:        Fetching nokogiri 1.19.1 (x86_64-linux-gnu)        
+remote:        Installing nokogiri 1.19.1 (x86_64-linux-gnu)        
+remote:        Fetching rack-session 2.1.1        
+remote:        Installing rack-session 2.1.1        
+remote:        Fetching rack-test 2.2.0        
+remote:        Installing rack-test 2.2.0        
+remote:        Fetching rackup 2.3.1        
+remote:        Installing rackup 2.3.1        
+remote:        Fetching sprockets 4.2.2        
+remote:        Fetching pp 0.6.3        
+remote:        Installing pp 0.6.3        
+remote:        Fetching multi_xml 0.8.1        
+remote:        Installing sprockets 4.2.2        
+remote:        Installing multi_xml 0.8.1        
+remote:        Fetching psych 5.3.1        
+remote:        Installing psych 5.3.1 with native extensions        
+remote:        Fetching websocket-driver 0.8.0        
+remote:        Installing websocket-driver 0.8.0 with native extensions        
+remote:        Fetching net-protocol 0.2.2        
+remote:        Installing net-protocol 0.2.2        
+remote:        Fetching autoprefixer-rails 10.4.21.0        
+remote:        Installing autoprefixer-rails 10.4.21.0        
+remote:        Fetching reline 0.6.3        
+remote:        Installing reline 0.6.3        
+remote:        Fetching ruby-vips 2.3.0        
+remote:        Installing ruby-vips 2.3.0        
+remote:        Fetching sassc 2.4.0        
+remote:        Installing sassc 2.4.0 with native extensions        
+remote:        Fetching puma 7.2.0        
+remote:        Installing puma 7.2.0 with native extensions        
+remote:        Fetching loofah 2.25.0        
+remote:        Installing loofah 2.25.0        
+remote:        Fetching httparty 0.24.2        
+remote:        Installing httparty 0.24.2        
+remote:        Fetching net-imap 0.6.3        
+remote:        Installing net-imap 0.6.3        
+remote:        Fetching net-pop 0.1.2        
+remote:        Installing net-pop 0.1.2        
+remote:        Fetching net-smtp 0.5.1        
+remote:        Installing net-smtp 0.5.1        
+remote:        Fetching bootstrap 4.6.2.1        
+remote:        Installing bootstrap 4.6.2.1        
+remote:        Fetching image_processing 1.14.0        
+remote:        Installing image_processing 1.14.0        
+remote:        Fetching rdoc 7.2.0        
+remote:        Installing rdoc 7.2.0        
+remote:        Fetching bootsnap 1.23.0        
+remote:        Installing bootsnap 1.23.0 with native extensions        
+remote:        Fetching rails-html-sanitizer 1.7.0        
+remote:        Installing rails-html-sanitizer 1.7.0        
+remote:        Fetching mail 2.9.0        
+remote:        Installing mail 2.9.0        
+remote:        Fetching minitest 6.0.2        
+remote:        Fetching irb 1.17.0        
+remote:        Installing minitest 6.0.2        
+remote:        Installing irb 1.17.0        
+remote:        Fetching activesupport 8.1.2        
+remote:        Installing activesupport 8.1.2        
+remote:        Fetching rails-dom-testing 2.3.0        
+remote:        Fetching globalid 1.3.0        
+remote:        Fetching activemodel 8.1.2        
+remote:        Installing rails-dom-testing 2.3.0        
+remote:        Installing globalid 1.3.0        
+remote:        Installing activemodel 8.1.2        
+remote:        Fetching actionview 8.1.2        
+remote:        Fetching activejob 8.1.2        
+remote:        Installing activejob 8.1.2        
+remote:        Installing actionview 8.1.2        
+remote:        Fetching activerecord 8.1.2        
+remote:        Installing activerecord 8.1.2        
+remote:        Fetching actionpack 8.1.2        
+remote:        Fetching jbuilder 2.14.1        
+remote:        Installing jbuilder 2.14.1        
+remote:        Installing actionpack 8.1.2        
+remote:        Fetching railties 8.1.2        
+remote:        Fetching actioncable 8.1.2        
+remote:        Installing actioncable 8.1.2        
+remote:        Installing railties 8.1.2        
+remote:        Fetching actionmailer 8.1.2        
+remote:        Installing actionmailer 8.1.2        
+remote:        Fetching sprockets-rails 3.5.2        
+remote:        Installing sprockets-rails 3.5.2        
+remote:        Fetching activestorage 8.1.2        
+remote:        Installing activestorage 8.1.2        
+remote:        Fetching actionmailbox 8.1.2        
+remote:        Installing actionmailbox 8.1.2        
+remote:        Fetching action_text-trix 2.1.16        
+remote:        Fetching importmap-rails 2.2.3        
+remote:        Fetching stimulus-rails 1.3.4        
+remote:        Installing action_text-trix 2.1.16        
+remote:        Installing importmap-rails 2.2.3        
+remote:        Installing stimulus-rails 1.3.4        
+remote:        Fetching turbo-rails 2.0.23        
+remote:        Fetching actiontext 8.1.2        
+remote:        Installing actiontext 8.1.2        
+remote:        Installing turbo-rails 2.0.23        
+remote:        Fetching rails 8.1.2        
+remote:        Installing rails 8.1.2        
+remote:        Fetching sassc-rails 2.1.2        
+remote:        Installing sassc-rails 2.1.2        
+remote:        Bundle complete! 20 Gemfile dependencies, 90 gems now installed.        
+remote:        Gems in the groups 'development' and 'test' were not installed.        
+remote:        Bundled gems are installed into `./vendor/bundle`        
+remote:        Post-install message from httparty:        
+remote:        When you HTTParty, you must party hard!        
+remote:        Bundle completed (61.56s)        
+remote:        Cleaning up the bundler cache.        
+remote:        Running: bundle list        
+remote: -----> Compiling Ruby/Rails        
+remote: 
+remote: [1m[33m###### WARNING:[0m        
+remote: 
+remote:        Installing a default version (24.13.0) of Node.js.        
+remote:        This version is not pinned and can change over time, causing unexpected failures.        
+remote:                
+remote:        Heroku recommends placing the `heroku/nodejs` buildpack in front of        
+remote:        `heroku/ruby` to install a specific version of node:        
+remote:                
+remote:        https://devcenter.heroku.com/articles/ruby-support#node-js-support        
+remote: 
+remote: 
+remote: [1m[33m###### WARNING:[0m        
+remote: 
+remote:        Installing a default version (1.22.22) of Yarn        
+remote:        This version is not pinned and can change over time, causing unexpected failures.        
+remote:                
+remote:        Heroku recommends placing the `heroku/nodejs` buildpack in front of the `heroku/ruby`        
+remote:        buildpack as it offers more comprehensive Node.js support, including the ability to        
+remote:        customise the Node.js version:        
+remote:                
+remote:        https://devcenter.heroku.com/articles/ruby-support#node-js-support        
+remote: 
+remote: -----> Installing node-v24.13.0-linux-x64        
+remote: -----> Installing yarn-v1.22.22        
+remote: -----> Detecting rake tasks        
+remote: -----> Preparing app for Rails asset pipeline        
+remote:        Running: rake assets:precompile        
+remote:        rake aborted!        
+remote:        NoMethodError: undefined method 'solid_queue' for an instance of Rails::Application::Configuration (NoMethodError)        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/railtie/configuration.rb:109:in 'Rails::Railtie::Configuration#method_missing'        
+remote:        /tmp/build_03bc012f/config/environments/production.rb:54:in 'block in <main>'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/railtie.rb:255:in 'BasicObject#instance_eval'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/railtie.rb:255:in 'Rails::Railtie#configure'        
+remote:        /tmp/build_03bc012f/config/environments/production.rb:3:in '<main>'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.23.0/lib/bootsnap/load_path_cache/core_ext/kernel_require.rb:33:in 'Kernel#require'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/zeitwerk-2.7.5/lib/zeitwerk/core_ext/kernel.rb:34:in 'Kernel#require'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/engine.rb:566:in 'block (2 levels) in <class:Engine>'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/engine.rb:565:in 'Array#each'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/engine.rb:565:in 'block in <class:Engine>'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/initializable.rb:24:in 'BasicObject#instance_exec'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/initializable.rb:24:in 'Rails::Initializable::Initializer#run'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/initializable.rb:103:in 'block in Rails::Initializable#run_initializers'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/tsort-0.2.0/lib/tsort.rb:231:in 'block in TSort.tsort_each'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/tsort-0.2.0/lib/tsort.rb:353:in 'block (2 levels) in TSort.each_strongly_connected_component'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/tsort-0.2.0/lib/tsort.rb:425:in 'block (2 levels) in TSort.each_strongly_connected_component_from'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/tsort-0.2.0/lib/tsort.rb:434:in 'TSort.each_strongly_connected_component_from'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/tsort-0.2.0/lib/tsort.rb:424:in 'block in TSort.each_strongly_connected_component_from'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/initializable.rb:65:in 'block in Rails::Initializable::Collection#tsort_each_child'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/initializable.rb:64:in 'Rails::Initializable::Collection#tsort_each_child'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/tsort-0.2.0/lib/tsort.rb:418:in 'Method#call'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/tsort-0.2.0/lib/tsort.rb:418:in 'TSort.each_strongly_connected_component_from'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/tsort-0.2.0/lib/tsort.rb:352:in 'block in TSort.each_strongly_connected_component'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/initializable.rb:59:in 'Array#each'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/initializable.rb:59:in 'Rails::Initializable::Collection#each'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/tsort-0.2.0/lib/tsort.rb:350:in 'Method#call'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/tsort-0.2.0/lib/tsort.rb:350:in 'TSort.each_strongly_connected_component'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/tsort-0.2.0/lib/tsort.rb:229:in 'TSort.tsort_each'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/tsort-0.2.0/lib/tsort.rb:208:in 'TSort#tsort_each'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/initializable.rb:102:in 'Rails::Initializable#run_initializers'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/application.rb:442:in 'Rails::Application#initialize!'        
+remote:        /tmp/build_03bc012f/config/environment.rb:5:in '<main>'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.23.0/lib/bootsnap/load_path_cache/core_ext/kernel_require.rb:33:in 'Kernel#require'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/zeitwerk-2.7.5/lib/zeitwerk/core_ext/kernel.rb:34:in 'Kernel#require'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/application.rb:418:in 'Rails::Application#require_environment!'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/railties-8.1.2/lib/rails/application.rb:569:in 'block in Rails::Application#run_tasks_blocks'        
+remote:        /tmp/build_03bc012f/vendor/bundle/ruby/3.4.0/gems/sprockets-rails-3.5.2/lib/sprockets/rails/task.rb:61:in 'block (2 levels) in Sprockets::Rails::Task#define'        
+remote:        Tasks: TOP => environment        
+remote:        (See full trace by running task with --trace)        
+remote: [1m[31m        
+remote:  !        
+remote:  !     Precompiling assets failed.        
+remote:  ![0m        
+remote:  !     Push rejected, failed to compile Ruby app.        
+remote: 
+remote:  !     Push failed        
+remote:  !        
+remote:  ! ## Warning - The same version of this code has already been built: 9db5f70759a40a03cb730dec5849379ee86dcc32        
+remote:  !        
+remote:  ! We have detected that you have triggered a build from source code with version 9db5f70759a40a03cb730dec5849379ee86dcc32        
+remote:  ! at least twice. One common cause of this behavior is attempting to deploy code from a different branch.        
+remote:  !        
+remote:  ! If you are developing on a branch and deploying via git you must run:        
+remote:  !        
+remote:  !     git push heroku <branchname>:main        
+remote:  !        
+remote:  ! This article goes into details on the behavior:        
+remote:  !   https://devcenter.heroku.com/articles/duplicate-build-version        
+remote: 
+remote: Verifying deploy...        
+remote: 
+remote: !	Push rejected to meals-mani-app.        
+remote: 
+To https://git.heroku.com/meals-mani-app.git
+ ! [remote rejected] master -> master (pre-receive hook declined)
+error: failed to push some refs to 'https://git.heroku.com/meals-mani-app.git'
