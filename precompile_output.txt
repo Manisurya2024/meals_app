@@ -1,0 +1,20 @@
+
+(process:10944): VIPS-WARNING **: 13:42:53.508: unable to load "C:\Ruby34-x64\msys64\ucrt64/lib/vips-modules-8.18\vips-heif.dll" -- 'C:\Ruby34-x64\msys64\ucrt64/lib/vips-modules-8.18\vips-heif.dll': The specified module could not be found.
+
+(process:10944): VIPS-WARNING **: 13:42:53.509: unable to load "C:\Ruby34-x64\msys64\ucrt64/lib/vips-modules-8.18\vips-jxl.dll" -- 'C:\Ruby34-x64\msys64\ucrt64/lib/vips-modules-8.18\vips-jxl.dll': The specified module could not be found.
+
+(process:10944): VIPS-WARNING **: 13:42:53.510: unable to load "C:\Ruby34-x64\msys64\ucrt64/lib/vips-modules-8.18\vips-magick.dll" -- 'C:\Ruby34-x64\msys64\ucrt64/lib/vips-modules-8.18\vips-magick.dll': The specified module could not be found.
+
+(process:10944): VIPS-WARNING **: 13:42:53.511: unable to load "C:\Ruby34-x64\msys64\ucrt64/lib/vips-modules-8.18\vips-openslide.dll" -- 'C:\Ruby34-x64\msys64\ucrt64/lib/vips-modules-8.18\vips-openslide.dll': The specified module could not be found.
+
+(process:10944): VIPS-WARNING **: 13:42:53.511: unable to load "C:\Ruby34-x64\msys64\ucrt64/lib/vips-modules-8.18\vips-poppler.dll" -- 'C:\Ruby34-x64\msys64\ucrt64/lib/vips-modules-8.18\vips-poppler.dll': The specified module could not be found.
+C:/Ruby34-x64/lib/ruby/3.4.0/win32/registry.rb:2: warning: C:/Ruby34-x64/lib/ruby/3.4.0/fiddle/import.rb is found in fiddle, which will no longer be part of the default gems starting from Ruby 4.0.0.
+You can add fiddle to your Gemfile or gemspec to silence this warning.
+rake aborted!
+NoMethodError: undefined method 'solid_queue' for an instance of Rails::Application::Configuration (NoMethodError)
+C:/Users/sec/meals_app/config/environments/production.rb:54:in 'block in <main>'
+C:/Users/sec/meals_app/config/environments/production.rb:3:in '<main>'
+C:/Users/sec/meals_app/config/environment.rb:5:in '<main>'
+C:/Ruby34-x64/bin/bundle:36:in '<main>'
+Tasks: TOP => environment
+(See full trace by running task with --trace)
