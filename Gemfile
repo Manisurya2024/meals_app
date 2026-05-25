@@ -18,7 +18,7 @@ gem "jbuilder"
 gem "sprockets-rails"
 
 # Image processing (optional)
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.0"
 
 # Timezone data (Windows)
 gem "tzinfo-data", platforms: %i[ windows jruby ]
